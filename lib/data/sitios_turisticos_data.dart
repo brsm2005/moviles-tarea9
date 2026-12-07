@@ -38,7 +38,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'iguanas marinas y piqueros de patas azules. Sus playas de arena blanca '
         'y aguas cristalinas son ideales para practicar esnórquel, buceo y '
         'observación responsable de fauna silvestre.',
-    imagen: 'images/galapagos.png',
+    imagen: 'images/galapagos.jpg',
     telefono: '+593 5 252 6189',
     coordenadas: '0.9538° S, 90.9656° O',
     favoritosIniciales: 98,
@@ -56,7 +56,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'Siete Maravillas del Mundo Moderno. Construida en el siglo XV, destaca '
         'por su extraordinaria arquitectura en piedra pulida, terrazas agrícolas '
         'y vistas panorámicas hacia la montaña Huayna Picchu y el río Urubamba.',
-    imagen: 'images/machu_picchu.png',
+    imagen: 'images/machu_picchu.jpg',
     telefono: '+51 84 582 030',
     coordenadas: '13.1631° S, 72.5450° O',
     favoritosIniciales: 124,
@@ -73,7 +73,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'el Centro Histórico de Quito alberga majestuosas iglesias barrocas como '
         'La Compañía de Jesús y San Francisco, plazas tradicionales, museos y '
         'miradores con vista directa hacia los Andes.',
-    imagen: 'images/quito.png',
+    imagen: 'images/quito.jpg',
     telefono: '+593 2 299 3300',
     coordenadas: '0.2202° S, 78.5123° O',
     favoritosIniciales: 76,
@@ -90,7 +90,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'metros de altitud. Los visitantes pueden recorrer la laguna de '
         'Limpiopungo, observar caballos salvajes y cóndores, hacer ciclismo de '
         'montaña y ascender hasta el refugio José Ribas.',
-    imagen: 'images/cotopaxi.png',
+    imagen: 'images/cotopaxi.jpg',
     telefono: '+593 3 281 0264',
     coordenadas: '0.6838° S, 78.4372° O',
     favoritosIniciales: 64,
@@ -107,7 +107,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'Sus aguas cambian de tonalidad entre azul intenso y verde esmeralda '
         'según la luz del sol y los minerales volcánicos. Se puede caminar por '
         'el borde del cráter, descender hasta la orilla y navegar en kayak.',
-    imagen: 'images/quilotoa.png',
+    imagen: 'images/quilotoa.jpg',
     telefono: '+593 3 281 4020',
     coordenadas: '0.8592° S, 78.9042° O',
     favoritosIniciales: 83,
@@ -124,7 +124,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'famosa Ruta de las Cascadas con el imponente Pailón del Diablo y el '
         'mirador de la Casa del Árbol. Es el destino perfecto para practicar '
         'canopy, rafting, senderismo y disfrutar de la gastronomía local.',
-    imagen: 'images/banos.png',
+    imagen: 'images/banos.jpg',
     telefono: '+593 3 274 0483',
     coordenadas: '1.3928° S, 78.4269° O',
     favoritosIniciales: 71,
@@ -141,7 +141,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'precisión astronómica. Durante los equinoccios, las sombras proyectadas '
         'crean la ilusión de una serpiente descendiendo por la escalinata. El '
         'complejo también incluye el Gran Juego de Pelota y el Cenote Sagrado.',
-    imagen: 'images/chichen_itza.png',
+    imagen: 'images/chichen_itza.jpg',
     telefono: '+52 985 851 0137',
     coordenadas: '20.6843° N, 88.5678° O',
     favoritosIniciales: 89,
@@ -158,7 +158,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'impresionantes del planeta. Su punto culminante es la Garganta del '
         'Diablo, con una caída de más de 80 metros de altura, accesible mediante '
         'pasarelas panorámicas y paseos ecológicos en tren y lancha.',
-    imagen: 'images/iguazu.png',
+    imagen: 'images/iguazu.jpg',
     telefono: '+54 3757 491 469',
     coordenadas: '25.6953° S, 54.4367° O',
     favoritosIniciales: 92,
@@ -175,7 +175,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'el ícono más reconocido de Francia. Desde sus tres niveles abiertos al '
         'público se obtienen vistas incomparables del río Sena, los Campos de '
         'Marte y los principales monumentos parisinos.',
-    imagen: 'images/torre_eiffel.png',
+    imagen: 'images/torre_eiffel.jpg',
     telefono: '+33 8 92 70 12 39',
     coordenadas: '48.8584° N, 2.2945° E',
     favoritosIniciales: 115,
@@ -192,7 +192,7 @@ const List<SitioTuristico> sitiosTuristicosIniciales = [
         'capacidad original para más de 50.000 espectadores. Sus arcos de '
         'travertino, su arena histórica y sus galerías subterráneas permiten '
         'recorrer casi dos mil años de historia y arquitectura clásica.',
-    imagen: 'images/coliseo.png',
+    imagen: 'images/coliseo.jpg',
     telefono: '+39 06 3996 7700',
     coordenadas: '41.8902° N, 12.4922° E',
     favoritosIniciales: 107,
